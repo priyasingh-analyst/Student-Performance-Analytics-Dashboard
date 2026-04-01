@@ -1,0 +1,77 @@
+ Student Performance Analytics Dashboard
+
+ Overview
+An interactive Power BI dashboard analyzing the academic performance 
+of 1000 students based on socio-economic and demographic factors.
+
+
+ Objective
+To identify key factors affecting student performance and provide 
+actionable recommendations for improving academic outcomes.
+
+
+Dashboard Pages
+
+ Page 1 — Overview
+- KPI Cards: Total Students, Target Avg Score, Pass %, At-Risk %
+- Performance Category donut chart (Poor / Average / Excellent)
+- Average Score by Gender
+- At-Risk Student gauge
+
+ Page 2 — Factor Analysis
+- Average Score by Parental Level of Education
+- Average Score by Lunch Type
+- Performance Category by Test Preparation Course
+- Actionable Recommendations
+
+ Page 3 — Deep Dive
+- Decomposition Tree (Avg Score → Lunch → Test Prep → Gender)
+- Reading vs Writing Score Scatter Plot
+- At-Risk Students Detail Table
+
+ Page 4 — Key Insights
+- Summary of all major findings
+
+---
+
+ Key Insights
+-  Students completing test prep scored higher
+- Standard lunch students outperform free/reduced lunch students
+-  Higher parental education = better student performance
+-  Reading & writing scores are strongly correlated
+-  3% students identified as at-risk — require targeted intervention
+
+
+## 🛠️ Tools & Technologies
+ Tool  Usage 
+ Power BI Desktop  Dashboard creation & visualization 
+
+
+ DAX  Custom measures (Pass %, At-risk %, Avg Score) 
+
+ Power Query  Data cleaning & transformation 
+ SQL Exploratory data analysis 
+
+
+Repository Structure
+ student-performance-analytics-dashboard
+ images          → Dashboard screenshots
+ sql             → Exploratory analysis queries
+ power-bi        → .pbix dashboard file
+ README.md       → Project documentation
+
+
+
+
+ Dataset
+ Source: Students Exam Scores Dataset
+ Records: 1000 students
+ Features: Gender, Lunch type, Test preparation, 
+  Parental education, Math/Reading/Writing scores
+
+
+
+ Author
+Priya Singh 
+Aspiring Data Analyst | Power BI | SQL | Python  
+🔗 [LinkedIn Profile](https://www.linkedin.com/in/priya-singh-b2b80527a/)
